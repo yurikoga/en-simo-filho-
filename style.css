@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #f4f7f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 40px;
+    color: #000;
+}
+
+.content {
+    display: flex;
+    gap: 60px;
+}
+
+.selectors-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.selector-item {
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: monospace;
+    font-size: 18px;
+    color: #555;
+    transition: background 0.2s;
+}
+
+.selector-item:hover, .selector-item.active {
+    background-color: #e8e8e8;
+}
+
+.dots-row {
+    display: flex;
+    gap: 12px;
+    height: 41px; /* Alinhamento com o texto da esquerda */
+    align-items: center;
+}
+
+.dot {
+    width: 22px;
+    height: 22px;
+    background-color: #4d83ff; /* Azul dos pontos */
+    border-radius: 50%;
+    border: 2px solid #4d83ff;
+    transition: all 0.2s;
+}
+
+/* Efeito de seleção igual ao print (bolinha vazia) */
+.dot.highlight {
+    background-color: transparent;
+    border: 2px solid #4d83ff;
+}
